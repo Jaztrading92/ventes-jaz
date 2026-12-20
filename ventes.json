@@ -1,5 +1,5 @@
 {
- "day": "2026-12-19",
+ "day": "2026-12-20",
  "sales": [
   {
    "id": "SALEY59GN49TB6QWAG4",
@@ -350,13 +350,6 @@
    "prix": 6553.0,
    "paye": 6553.0,
    "p": "Créer sa propre stratégie de trading"
-  },
-  {
-   "id": "SALE6X3JPLUMLOEQXU9",
-   "t": "2026-09-20T03:58:09.000000Z",
-   "prix": 3929.0,
-   "paye": 3929.0,
-   "p": "Les Langages du Marché — Décrypter les Chandeliers Japonais"
   }
  ]
 }

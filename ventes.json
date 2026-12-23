@@ -1,5 +1,5 @@
 {
- "day": "2026-12-22",
+ "day": "2026-12-23",
  "sales": [
   {
    "id": "SALEY59GN49TB6QWAG4",
@@ -343,13 +343,6 @@
    "prix": 4591.0,
    "paye": 4591.0,
    "p": "Indicateurs institutionnels avancés"
-  },
-  {
-   "id": "SALESXNGB0N12TUHCSV",
-   "t": "2026-09-23T22:07:25.000000Z",
-   "prix": 6553.0,
-   "paye": 6553.0,
-   "p": "Créer sa propre stratégie de trading"
   }
  ]
 }

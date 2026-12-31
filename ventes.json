@@ -1,5 +1,5 @@
 {
- "day": "2026-12-30",
+ "day": "2026-12-31",
  "sales": [
   {
    "id": "SALEY59GN49TB6QWAG4",
@@ -319,27 +319,6 @@
   {
    "id": "SALEM1KC7NBBNVEX6UC",
    "t": "2026-10-03T09:08:07.000000Z",
-   "prix": 4591.0,
-   "paye": 4591.0,
-   "p": "Indicateurs institutionnels avancés"
-  },
-  {
-   "id": "SALEDH6A5181CMS8B0S",
-   "t": "2026-10-01T22:20:41.000000Z",
-   "prix": 2616.0,
-   "paye": 2616.0,
-   "p": "Plan de trading professionnel"
-  },
-  {
-   "id": "SALE0U2UGMMSUBAKZTU",
-   "t": "2026-10-01T22:13:50.000000Z",
-   "prix": 6553.0,
-   "paye": 6553.0,
-   "p": "Créer sa propre stratégie de trading"
-  },
-  {
-   "id": "SALE62UATTZ7CP29HOX",
-   "t": "2026-10-01T20:06:18.000000Z",
    "prix": 4591.0,
    "paye": 4591.0,
    "p": "Indicateurs institutionnels avancés"

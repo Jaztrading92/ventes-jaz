@@ -1,5 +1,5 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "sales": [
   {
    "id": "SALEY59GN49TB6QWAG4",
@@ -308,20 +308,6 @@
    "prix": 10489.0,
    "paye": 10489.0,
    "p": "Pack Stratège JAZ : Crée ta stratégie et 200 indicateurs institutionnels"
-  },
-  {
-   "id": "SALE5IASEJ44NSXX27B",
-   "t": "2026-10-03T15:53:40.000000Z",
-   "prix": 6553.0,
-   "paye": 6553.0,
-   "p": "Créer sa propre stratégie de trading"
-  },
-  {
-   "id": "SALEM1KC7NBBNVEX6UC",
-   "t": "2026-10-03T09:08:07.000000Z",
-   "prix": 4591.0,
-   "paye": 4591.0,
-   "p": "Indicateurs institutionnels avancés"
   }
  ]
 }
